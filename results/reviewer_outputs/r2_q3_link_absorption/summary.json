@@ -1,0 +1,79 @@
+{
+  "analysis": "r2_q3_link_absorption",
+  "question": "Q3, 'How sensitive is Experiment 3 to the continuous rehearsal of background facts during the linking phase?' and W5, '~20 trials ... thousands of epochs where original facts and anchors are continuously rehearsed'",
+  "source": "stored intervention states `results/f3/controls_w*_d*.npz`; new runs (full and link_only, as in r2_q3_rehearsal)",
+  "summary": {
+    "N1_full": {
+      "prem_x": 12.0,
+      "prem_y": 12.0,
+      "drel_x": 0.7281201130810493,
+      "drel_y": 0.08352657027909524,
+      "drel_z": 1.0303768594482072,
+      "dA": 1.7666928369318604,
+      "dB": 1.8895321993132814,
+      "d_A20": 3.42116529582688,
+      "d_B00": 3.714909188481788,
+      "B_translation_frac": 1.0
+    },
+    "N1_link_only": {
+      "prem_x": 2.0,
+      "prem_y": 10.0,
+      "drel_x": 1.1402908370424942,
+      "drel_y": 0.0,
+      "drel_z": 0.0,
+      "dA": 0.3565440786324177,
+      "dB": 0.35654407863241727,
+      "d_A20": 3.2088967076917596,
+      "d_B00": 3.2088967076917556,
+      "B_translation_frac": 0.238418068263225
+    },
+    "N2_full": {
+      "prem_x": 12.0,
+      "prem_y": 12.0,
+      "drel_x": 0.5857240707781068,
+      "drel_y": 0.38873728110270855,
+      "drel_z": 0.6669610603478562,
+      "dA": 2.518250979106893,
+      "dB": 7.474399727265076,
+      "d_A20": 3.074145100069542,
+      "d_B00": 10.837804402362647,
+      "B_translation_frac": 1.0
+    },
+    "N2_link_only": {
+      "prem_x": 2.0,
+      "prem_y": 10.0,
+      "drel_x": 1.403033510701959,
+      "drel_y": 0.01171243918276674,
+      "drel_z": 0.08902660563088284,
+      "dA": 1.0079212673704911,
+      "dB": 0.8704343025522805,
+      "d_A20": 5.6839014637201855,
+      "d_B00": 5.211714093246583,
+      "B_translation_frac": 0.07862223333468558
+    },
+    "N3_full": {
+      "prem_x": 12.0,
+      "prem_y": 12.0,
+      "drel_x": 0.0954920640506118,
+      "drel_y": 0.05447265680810526,
+      "drel_z": 0.09607125649317397,
+      "dA": 0.3023448980821537,
+      "dB": 16.116572364872383,
+      "d_A20": 0.3291595390809772,
+      "d_B00": 16.28953597541102,
+      "B_translation_frac": 1.0
+    },
+    "N3_link_only": {
+      "prem_x": 2.0,
+      "prem_y": 10.0,
+      "drel_x": 1.3756679792920394,
+      "drel_y": 0.019255801193035636,
+      "drel_z": 0.1633024484606494,
+      "dA": 1.4074209224410408,
+      "dB": 1.1576280860144668,
+      "d_A20": 6.101888622373375,
+      "d_B00": 5.231367773620214,
+      "B_translation_frac": 0.0326426356629828
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "analysis": "r2_q2_random_designs",
+  "question": "W3, 'the 3,200 law-world pairs come from a few selected topologies'; Q2, 'how do topology, presentation frequency and retrieval geometry separately contribute to emergence timing?'",
+  "source": "new worlds from `worlds.lattice_world` with specs drawn in this script (saved as design.json); new runs",
+  "summary": {
+    "N1_uniform": {
+      "n": 80,
+      "emerged_net": 80,
+      "emerged_pred": 80,
+      "t_min": 200.0,
+      "t_max": 12850.0,
+      "r2_spectral": 0.9999882689079568,
+      "r2_frequency": 0.456763968983636,
+      "r2_frequency_insample": 0.5043384163820467,
+      "corr_spec_resid_spacing": 0.019299194609566275,
+      "corr_freq_resid_spacing": -0.10681009189133289
+    },
+    "N1_unequal": {
+      "n": 80,
+      "emerged_net": 80,
+      "emerged_pred": 80,
+      "t_min": 325.0,
+      "t_max": 36850.0,
+      "r2_spectral": 0.9999993181524555,
+      "r2_frequency": -0.4123266008239237,
+      "r2_frequency_insample": 0.016921882686314227,
+      "corr_spec_resid_spacing": 0.05080029044984352,
+      "corr_freq_resid_spacing": -0.09556118610125618
+    },
+    "N1_both": {
+      "n": 160,
+      "emerged_net": 160,
+      "emerged_pred": 160,
+      "t_min": 200.0,
+      "t_max": 36850.0,
+      "r2_spectral": 0.9999930544457438,
+      "r2_frequency": -0.11393948969884105,
+      "r2_frequency_insample": 0.00231299879836111,
+      "corr_spec_resid_spacing": 0.019847725618733176,
+      "corr_freq_resid_spacing": -0.12257838438837775
+    },
+    "N2_uniform": {
+      "n": 400,
+      "emerged_net": 400,
+      "emerged_pred": 400,
+      "t_min": 140.0,
+      "t_max": 955.0,
+      "r2_spectral": 0.9914377376046724,
+      "r2_frequency": 0.30088926592375953,
+      "r2_frequency_insample": 0.356618722815345,
+      "corr_spec_resid_spacing": -0.0733700485557322,
+      "corr_freq_resid_spacing": -0.12046484932944194
+    },
+    "N2_unequal": {
+      "n": 400,
+      "emerged_net": 400,
+      "emerged_pred": 400,
+      "t_min": 405.0,
+      "t_max": 6720.0,
+      "r2_spectral": 0.9934272081898049,
+      "r2_frequency": -0.4401209839006359,
+      "r2_frequency_insample": 0.005143563532448381,
+      "corr_spec_resid_spacing": -0.06604004384118561,
+      "corr_freq_resid_spacing": -0.043400896777409194
+    },
+    "N2_both": {
+      "n": 800,
+      "emerged_net": 800,
+      "emerged_pred": 800,
+      "t_min": 140.0,
+      "t_max": 6720.0,
+      "r2_spectral": 0.9926856150548298,
+      "r2_frequency": -0.08692689413336296,
+      "r2_frequency_insample": 0.003487269361008183,
+      "corr_spec_resid_spacing": -0.0694675058854408,
+      "corr_freq_resid_spacing": -0.07063267459068326
+    },
+    "N3_uniform": {
+      "n": 200,
+      "emerged_net": 200,
+      "emerged_pred": 200,
+      "t_min": 140.0,
+      "t_max": 455.0,
+      "r2_spectral": 0.9326884879540126,
+      "r2_frequency": 0.11806520168506851,
+      "r2_frequency_insample": 0.1739716272888674,
+      "corr_spec_resid_spacing": -0.0718669391462068,
+      "corr_freq_resid_spacing": -0.17535515102502872
+    },
+    "N3_unequal": {
+      "n": 200,
+      "emerged_net": 200,
+      "emerged_pred": 200,
+      "t_min": 575.0,
+      "t_max": 3150.0,
+      "r2_spectral": 0.9829354768280634,
+      "r2_frequency": -0.275929420857427,
+      "r2_frequency_insample": 0.003949182980455435,
+      "corr_spec_resid_spacing": -0.08330408569568332,
+      "corr_freq_resid_spacing": -0.19139376048859721
+    },
+    "N3_both": {
+      "n": 400,
+      "emerged_net": 400,
+      "emerged_pred": 400,
+      "t_min": 140.0,
+      "t_max": 3150.0,
+      "r2_spectral": 0.9555037605325133,
+      "r2_frequency": -0.08029513162832269,
+      "r2_frequency_insample": 0.007461035482541067,
+      "corr_spec_resid_spacing": -0.069430181068979,
+      "corr_freq_resid_spacing": -0.17188531900387774
+    },
+    "N1_regime_change": {
+      "pairs": 80,
+      "median": -0.1824686397965572,
+      "r2": 0.999983375764861
+    },
+    "N2_regime_change": {
+      "pairs": 400,
+      "median": -0.07659047912117034,
+      "r2": 0.9824640953445686
+    },
+    "N3_regime_change": {
+      "pairs": 200,
+      "median": -0.020965188419919508,
+      "r2": 0.8403532759037549
+    }
+  }
+}

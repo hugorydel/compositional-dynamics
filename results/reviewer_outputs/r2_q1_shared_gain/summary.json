@@ -1,0 +1,271 @@
+{
+  "analysis": "r2_q1_shared_gain",
+  "question": "Q1, 'What mathematical feature of the deep factorization compresses emergence spread?' (with W2)",
+  "source": "cells of `r2_w2_depth_controls` (network t*, full-ODE t*, layer norms) and rebuilt Exp. 1 worlds",
+  "summary": {
+    "N2_init0.025_lr0.015": {
+      "spread": {
+        "net": 2.248447204968944,
+        "pred": 2.248447204968944,
+        "meas": 1.8202764976958525,
+        "closed": 1.604,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 0,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9998801605132903,
+        "meas": 0.13719727539586835,
+        "closed": -0.7867791224465868,
+        "const": NaN
+      }
+    },
+    "N2_init0.025_lr0.03": {
+      "spread": {
+        "net": 2.234567901234568,
+        "pred": 2.234567901234568,
+        "meas": 1.8256880733944953,
+        "closed": 1.608,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 0,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9994044240782909,
+        "meas": 0.12838946114267014,
+        "closed": -0.7910459333212132,
+        "const": NaN
+      }
+    },
+    "N2_init0.05_lr0.015": {
+      "spread": {
+        "net": 2.2327044025157234,
+        "pred": 2.2468354430379747,
+        "meas": 1.8625592417061612,
+        "closed": 1.6725663716814159,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 0,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9999083643144441,
+        "meas": 0.12777711286511528,
+        "closed": -0.2193278837675996,
+        "const": NaN
+      }
+    },
+    "N2_init0.05_lr0.03": {
+      "spread": {
+        "net": 2.225,
+        "pred": 2.225,
+        "meas": 1.8584905660377358,
+        "closed": 1.6725663716814159,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 0,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9996036204940641,
+        "meas": 0.1254376000069849,
+        "closed": -0.21099570371490728,
+        "const": NaN
+      }
+    },
+    "N2_init0.1_lr0.015": {
+      "spread": {
+        "net": 2.056497175141243,
+        "pred": 2.0795454545454546,
+        "meas": 1.849785407725322,
+        "closed": 1.0,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 0,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9999157812082629,
+        "meas": -0.0429670356779801,
+        "closed": -100.85595915274233,
+        "const": -185.20602406450007
+      }
+    },
+    "N2_init0.1_lr0.03": {
+      "spread": {
+        "net": 2.044943820224719,
+        "pred": 2.067415730337079,
+        "meas": 1.8461538461538463,
+        "closed": 1.0,
+        "const": 1.2782426778242677
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 0,
+        "closed": 0,
+        "const": 10
+      },
+      "r2": {
+        "pred": 0.9973209257237287,
+        "meas": -0.003315780175931593,
+        "closed": -99.21941846859086,
+        "const": -167.4614899859396
+      }
+    },
+    "N3_init0.025_lr0.015": {
+      "spread": {
+        "net": 1.1575342465753424,
+        "pred": 1.1575342465753424,
+        "meas": 1.1878172588832487,
+        "closed": 1.08,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 3,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9682265590407638,
+        "meas": -8.040089022972888,
+        "closed": -26.424497254944797,
+        "const": NaN
+      }
+    },
+    "N3_init0.025_lr0.03": {
+      "spread": {
+        "net": 1.1409395973154361,
+        "pred": 1.1486486486486487,
+        "meas": 1.3535353535353536,
+        "closed": 1.0798611111111112,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 0,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9837643413639686,
+        "meas": -7.470156532027579,
+        "closed": -29.19505527320773,
+        "const": NaN
+      }
+    },
+    "N3_init0.05_lr0.015": {
+      "spread": {
+        "net": 1.2685714285714285,
+        "pred": 1.247191011235955,
+        "meas": 1.246031746031746,
+        "closed": 1.1353135313531353,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 3,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9981510452395235,
+        "meas": -8.238894641349562,
+        "closed": -12.614870244525953,
+        "const": NaN
+      }
+    },
+    "N3_init0.05_lr0.03": {
+      "spread": {
+        "net": 1.2333333333333334,
+        "pred": 1.2613636363636365,
+        "meas": 1.253968253968254,
+        "closed": 1.131578947368421,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 3,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9883555144668301,
+        "meas": -6.147846485622634,
+        "closed": -11.595590094683914,
+        "const": NaN
+      }
+    },
+    "N3_init0.1_lr0.015": {
+      "spread": {
+        "net": 1.3333333333333333,
+        "pred": 1.3398692810457515,
+        "meas": 1.444954128440367,
+        "closed": 1.1936936936936937,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 1,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9865963046183001,
+        "meas": -5.065440877594125,
+        "closed": -3.579585803332505,
+        "const": NaN
+      }
+    },
+    "N3_init0.1_lr0.03": {
+      "spread": {
+        "net": 1.3376623376623376,
+        "pred": 1.3376623376623376,
+        "meas": 1.4363636363636363,
+        "closed": 1.1981981981981982,
+        "const": NaN
+      },
+      "unreached": {
+        "net": 0,
+        "pred": 0,
+        "meas": 1,
+        "closed": 0,
+        "const": 16
+      },
+      "r2": {
+        "pred": 0.9944053057261353,
+        "meas": -5.282534774647121,
+        "closed": -3.5326541427090508,
+        "const": NaN
+      }
+    }
+  }
+}

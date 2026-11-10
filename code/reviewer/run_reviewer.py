@@ -9,8 +9,12 @@ answers.
   r2_q2_variance       Reviewer 2, Q2: between-law vs within-law agreement
   r2_q3_rehearsal      Reviewer 2, Q3/W5: integration under reduced rehearsal (new runs)
   r2_q5_partial        Reviewer 2, Q5/W4: partial resolution with two null directions (new runs)
+  r2_q3_link_absorption  Reviewer 2, Q3/W5: where the link goes without rehearsal (new runs)
+  r2_w2_depth_controls   Reviewer 2, W2/Q1: depth compression vs init scale and learning rate (new runs)
+  r2_q1_shared_gain      Reviewer 2, Q1: shared-gain reduced model (reads r2_w2_depth_controls cells)
+  r2_q2_random_designs   Reviewer 2, W3/Q2: random designs, topology vs frequency vs geometry (new runs)
 
-The two new-run analyses keep one file per world and depth in
+The new-run analyses keep one file per world and depth in
 `<name>/cells/` and skip cells that exist, so with the cells present this
 script only re-summarizes them. Without them it reruns every cell on one
 process (hours); run those scripts directly with --nproc instead.
@@ -26,11 +30,15 @@ import time
 import _boot  # noqa: F401
 from common import OUT_ROOT
 
+import r2_q1_shared_gain
+import r2_q2_random_designs
 import r2_q2_variance
+import r2_q3_link_absorption
 import r2_q3_rehearsal
 import r2_q4_construction
 import r2_q4_selection
 import r2_q5_partial
+import r2_w2_depth_controls
 
 ANALYSES = {
     "r2_q4_construction": (r2_q4_construction, "Reviewer 2, Q4: Exp. 2 tokens, null space and rho"),
@@ -38,6 +46,10 @@ ANALYSES = {
     "r2_q2_variance": (r2_q2_variance, "Reviewer 2, Q2: between-law vs within-law agreement"),
     "r2_q3_rehearsal": (r2_q3_rehearsal, "Reviewer 2, Q3/W5: integration under reduced rehearsal"),
     "r2_q5_partial": (r2_q5_partial, "Reviewer 2, Q5/W4: partial resolution with two null directions"),
+    "r2_q3_link_absorption": (r2_q3_link_absorption, "Reviewer 2, Q3/W5: where the link goes without rehearsal"),
+    "r2_w2_depth_controls": (r2_w2_depth_controls, "Reviewer 2, W2/Q1: depth compression vs init scale and learning rate"),
+    "r2_q1_shared_gain": (r2_q1_shared_gain, "Reviewer 2, Q1: shared-gain reduced model of depth compression"),
+    "r2_q2_random_designs": (r2_q2_random_designs, "Reviewer 2, W3/Q2: random designs, topology vs frequency vs geometry"),
 }
 
 

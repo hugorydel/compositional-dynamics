@@ -20,8 +20,12 @@ Run everything with `python code/reviewer/run_reviewer.py`, or one script on its
 | `r2_q2_variance.py` | Reviewer 2, Q2: between-law vs within-law agreement | `results/_timing_summary.npz` | under 1 s |
 | `r2_q3_rehearsal.py` | Reviewer 2, Q3/W5: inference and premise retention after the link under full, 25%, anchors + link, and link-only rehearsal (plus link-only at a higher rate) | `results/f3/controls_w*_d*.npz` (pretrained weights), `controls_pred_*.npz` | about 1 core-minute per world and depth |
 | `r2_q5_partial.py` | Reviewer 2, Q5/W4: three lattices, two free translations, one link; resolved vs unresolved queries, theory vs network | new worlds built in the script | about 1 core-minute per world and depth |
+| `r2_q3_link_absorption.py` | Reviewer 2, Q3/W5: which premises break and which tokens move when the link is trained without rehearsal | as `r2_q3_rehearsal.py` | about 1 core-minute per world and depth |
+| `r2_w2_depth_controls.py` | Reviewer 2, W2 (data for Q1): Exp. 1 at N = 2, 3 under init sd {0.025, 0.05, 0.1} x lr_target {0.015, 0.03}; spread ratio, loss and layer gains; the paper condition is checked against `results/_timing_summary.npz` | new runs of Exp. 1 worlds | 2–7 core-minutes per cell; 360 cells for 30 worlds |
+| `r2_q1_shared_gain.py` | Reviewer 2, Q1: replaces the layer products by one shared scalar gain (measured from the layer norms, or closed from the spectrum and initial norms) and compares t* and spread with the network and the full ODE | `r2_w2_depth_controls` cells (worlds 0-9 by default) | 0.5-2 core-minutes per cell |
+| `r2_q2_random_designs.py` | Reviewer 2, W3/Q2: 40 law specs drawn by fixed rules (saved as design.json), uniform vs unequal counts; spectral vs frequency-only predictor, regime change, retrieval geometry | new worlds built in the script | about 1 h on 4 cores for N = 1-3 |
 
-The last two run new training. They store one file per world and depth in
+The scripts marked "new runs" (r2_q2_random_designs, r2_q3_*, r2_q5_*, r2_w2_*) run new training. They store one file per world and depth in
 `results/reviewer_outputs/<name>/cells/`, skip cells that already exist, and
 then summarize all cells. Typical use:
 
