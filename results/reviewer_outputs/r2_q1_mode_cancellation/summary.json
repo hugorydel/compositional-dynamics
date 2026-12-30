@@ -1,0 +1,82 @@
+{
+  "analysis": "r2_q1_mode_cancellation",
+  "question": "Q1, 'What mathematical feature of the deep factorization compresses emergence spread?' (with W2)",
+  "source": "Exp. 1 worlds rebuilt by `worlds.emergence_world`, initial weights from `models.make_model`; stored network and full-ODE t* from `results/_timing_summary.npz`. No training",
+  "summary": {
+    "modes": {
+      "n_sig_median": 12.0,
+      "lam_span_median": 513.8116225612987,
+      "lam_span_range": [
+        15.835003307805094,
+        2172.4954936907575
+      ],
+      "c_span_median": 6.0262843470595,
+      "c_span_range": [
+        1.6760539506403358,
+        33.46668829247513
+      ],
+      "slope_median": -1.0348133639833392,
+      "slope_range": [
+        -1.2276431899886617,
+        -0.7965399544440962
+      ],
+      "slowest_mode_spread_lambda": 1.7680883367518327,
+      "slowest_mode_spread_c": 1.684396477778395
+    },
+    "N1_typical": {
+      "spread_net": 5.3930817610062896,
+      "spread_pred": 5.39622641509434,
+      "spread_mode": 5.383647798742138,
+      "r2_mode": 0.9998279437627406,
+      "r2_pred": 0.9999964967864247,
+      "corr_mode": 0.999914796190812,
+      "reached": 800,
+      "total": 800,
+      "median_ratio_mode_over_net": 1.0
+    },
+    "N2_typical": {
+      "spread_net": 2.1219512195121952,
+      "spread_pred": 2.1219512195121952,
+      "spread_mode": 1.7605042016806722,
+      "r2_mode": -14.799795770686265,
+      "r2_pred": 0.9971788868480898,
+      "corr_mode": 0.6078281409694108,
+      "reached": 800,
+      "total": 800,
+      "median_ratio_mode_over_net": 2.7984375
+    },
+    "N2_aligned": {
+      "spread_net": 2.1219512195121952,
+      "spread_pred": 2.1219512195121952,
+      "spread_mode": 1.8641509433962264,
+      "r2_mode": -18.407939261147444,
+      "r2_pred": 0.9971788868480898,
+      "corr_mode": 0.5506278641953848,
+      "reached": 800,
+      "total": 800,
+      "median_ratio_mode_over_net": 3.1072455434157558
+    },
+    "N3_typical": {
+      "spread_net": 1.288888888888889,
+      "spread_pred": 1.288888888888889,
+      "spread_mode": 1.7024793388429753,
+      "r2_mode": -230.2788758117744,
+      "r2_pred": 0.9864284382827858,
+      "corr_mode": 0.3279841851836124,
+      "reached": 800,
+      "total": 800,
+      "median_ratio_mode_over_net": 7.092063492063492
+    },
+    "N3_aligned": {
+      "spread_net": 1.288888888888889,
+      "spread_pred": 1.288888888888889,
+      "spread_mode": 1.7615894039735098,
+      "r2_mode": -297.3625964867669,
+      "r2_pred": 0.9864284382827858,
+      "corr_mode": 0.23441084351732222,
+      "reached": 795,
+      "total": 800,
+      "median_ratio_mode_over_net": 9.023255813953488
+    }
+  }
+}

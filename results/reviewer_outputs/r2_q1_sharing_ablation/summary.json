@@ -1,0 +1,151 @@
+{
+  "analysis": "r2_q1_sharing_ablation",
+  "question": "Q1, 'What mathematical feature of the deep factorization compresses emergence spread?' (with W2)",
+  "source": "Exp. 1 worlds rebuilt by `worlds.emergence_world`, initial weights from `models.make_model`; stored t* from `results/_timing_summary.npz`. New ODE integrations",
+  "summary": {
+    "N2_shared": {
+      "worlds": 30,
+      "spread": 2.2125,
+      "spread_net": 2.2,
+      "spread_pred": 2.2125,
+      "r2": 0.9956939437796549,
+      "corr": 0.9978597654470668,
+      "ratio_net": 1.0,
+      "ratio_shared": 1.0,
+      "reached": 480,
+      "total": 480,
+      "loss_at_net_end": 0.262163436897811,
+      "r2_shared_vs_pred": 1.0,
+      "n_groups": 1,
+      "purity": 0.800468544692807
+    },
+    "N2_within_law": {
+      "worlds": 10,
+      "spread": 2.348684210526316,
+      "spread_net": 2.225,
+      "spread_pred": 2.225,
+      "r2": -6.465961505403845,
+      "corr": 0.5920902548259984,
+      "ratio_net": 1.9434865900383143,
+      "ratio_shared": 1.9485370950888192,
+      "reached": 160,
+      "total": 160,
+      "loss_at_net_end": 0.43091548404936764,
+      "r2_shared_vs_pred": null,
+      "n_groups": 16,
+      "purity": 0.800468544692807
+    },
+    "N2_private": {
+      "worlds": 30,
+      "spread": 1.8522167487684729,
+      "spread_net": 2.2,
+      "spread_pred": 2.2125,
+      "r2": -11.658037634797857,
+      "corr": 0.629393593118819,
+      "ratio_net": 2.5358974358974358,
+      "ratio_shared": 2.5529115341545356,
+      "reached": 480,
+      "total": 480,
+      "loss_at_net_end": 0.8285193448913579,
+      "r2_shared_vs_pred": null,
+      "n_groups": 328,
+      "purity": 0.800468544692807
+    },
+    "N3_shared": {
+      "worlds": 30,
+      "spread": 1.3295454545454546,
+      "spread_net": 1.3146067415730338,
+      "spread_pred": 1.3295454545454546,
+      "r2": 0.9834895002359315,
+      "corr": 0.9920183643915224,
+      "ratio_net": 1.0,
+      "ratio_shared": 1.0,
+      "reached": 480,
+      "total": 480,
+      "loss_at_net_end": 0.8385101280289512,
+      "r2_shared_vs_pred": 1.0,
+      "n_groups": 1,
+      "purity": 0.800468544692807
+    },
+    "N3_within_law": {
+      "worlds": 10,
+      "spread": 1.4790419161676647,
+      "spread_net": 1.2333333333333334,
+      "spread_pred": 1.2613636363636365,
+      "r2": -30.202996279932567,
+      "corr": 0.27087920236748864,
+      "ratio_net": 2.1019719771665804,
+      "ratio_shared": 2.094934333958724,
+      "reached": 160,
+      "total": 160,
+      "loss_at_net_end": 1.3887451566342819,
+      "r2_shared_vs_pred": null,
+      "n_groups": 16,
+      "purity": 0.800468544692807
+    },
+    "N3_private": {
+      "worlds": 30,
+      "spread": 1.7724137931034483,
+      "spread_net": 1.3146067415730338,
+      "spread_pred": 1.3295454545454546,
+      "r2": -156.25690451352085,
+      "corr": 0.33382271230492033,
+      "ratio_net": 5.27906976744186,
+      "ratio_shared": 5.27906976744186,
+      "reached": 480,
+      "total": 480,
+      "loss_at_net_end": 1.6464756679420685,
+      "r2_shared_vs_pred": null,
+      "n_groups": 328,
+      "purity": 0.800468544692807
+    },
+    "paired_N2_private": {
+      "worlds": 30,
+      "shared_median": 2.56949806949807,
+      "other_median": 2.5631414267834796,
+      "ratio_median": 1.037798343475321,
+      "ratio_range": [
+        0.6392750489136032,
+        1.4094827586206895
+      ],
+      "shared_smaller": 18,
+      "sign_p": 0.361594608053565
+    },
+    "paired_N2_within_law": {
+      "worlds": 10,
+      "shared_median": 2.578655578655579,
+      "other_median": 3.729860365198711,
+      "ratio_median": 1.4610049429128376,
+      "ratio_range": [
+        0.862310815799188,
+        1.7382125263898662
+      ],
+      "shared_smaller": 9,
+      "sign_p": 0.021484375
+    },
+    "paired_N3_private": {
+      "worlds": 30,
+      "shared_median": 1.5334281650071124,
+      "other_median": 2.819034224097515,
+      "ratio_median": 1.7904418528142017,
+      "ratio_range": [
+        0.9505308509001384,
+        3.3083458270864567
+      ],
+      "shared_smaller": 29,
+      "sign_p": 5.774199962615967e-08
+    },
+    "paired_N3_within_law": {
+      "worlds": 10,
+      "shared_median": 1.460819009100101,
+      "other_median": 2.035018329153,
+      "ratio_median": 1.3548979755876307,
+      "ratio_range": [
+        1.1627003399708595,
+        1.6780960064542152
+      ],
+      "shared_smaller": 10,
+      "sign_p": 0.001953125
+    }
+  }
+}

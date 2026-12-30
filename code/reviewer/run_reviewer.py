@@ -12,6 +12,9 @@ answers.
   r2_q3_link_absorption  Reviewer 2, Q3/W5: where the link goes without rehearsal (new runs)
   r2_w2_depth_controls   Reviewer 2, W2/Q1: depth compression vs init scale and learning rate (new runs)
   r2_q1_shared_gain      Reviewer 2, Q1: shared-gain reduced model (reads r2_w2_depth_controls cells)
+  r2_q1_mode_cancellation  Reviewer 2, Q1: per-mode cancellation (lambda x target strength), no training
+  r2_q1_sharing_ablation   Reviewer 2, Q1 (Code11): shared vs private hidden layers, full vector ODE (new runs)
+  r2_q1_update_decomposition  Reviewer 2, Q1 (Code11): own / within-law / other-law parts of each mode's update (new runs)
   r2_q2_random_designs   Reviewer 2, W3/Q2: random designs, topology vs frequency vs geometry (new runs)
 
 The new-run analyses keep one file per world and depth in
@@ -30,7 +33,10 @@ import time
 import _boot  # noqa: F401
 from common import OUT_ROOT
 
+import r2_q1_mode_cancellation
 import r2_q1_shared_gain
+import r2_q1_sharing_ablation
+import r2_q1_update_decomposition
 import r2_q2_random_designs
 import r2_q2_variance
 import r2_q3_link_absorption
@@ -49,6 +55,9 @@ ANALYSES = {
     "r2_q3_link_absorption": (r2_q3_link_absorption, "Reviewer 2, Q3/W5: where the link goes without rehearsal"),
     "r2_w2_depth_controls": (r2_w2_depth_controls, "Reviewer 2, W2/Q1: depth compression vs init scale and learning rate"),
     "r2_q1_shared_gain": (r2_q1_shared_gain, "Reviewer 2, Q1: shared-gain reduced model of depth compression"),
+    "r2_q1_mode_cancellation": (r2_q1_mode_cancellation, "Reviewer 2, Q1: per-mode cancellation behind depth compression"),
+    "r2_q1_sharing_ablation": (r2_q1_sharing_ablation, "Reviewer 2, Q1 (Code11): hidden-layer sharing ablation"),
+    "r2_q1_update_decomposition": (r2_q1_update_decomposition, "Reviewer 2, Q1 (Code11): decomposition of the updates"),
     "r2_q2_random_designs": (r2_q2_random_designs, "Reviewer 2, W3/Q2: random designs, topology vs frequency vs geometry"),
 }
 

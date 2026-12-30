@@ -1,0 +1,53 @@
+{
+  "analysis": "r2_q1_update_decomposition",
+  "question": "Q1, 'What mathematical feature of the deep factorization compresses emergence spread?' (with W2)",
+  "source": "Exp. 1 worlds rebuilt, initial weights from `models.make_model`; the paper's ODE integrated in the mode basis",
+  "summary": {
+    "N2": {
+      "worlds": 10,
+      "own": [
+        0.7237089258393867,
+        0.6131043693338588,
+        0.8736400084238486
+      ],
+      "within": [
+        0.08480120155757641,
+        0.013402917562499003,
+        0.20247796936581341
+      ],
+      "other": [
+        0.18764203416657216,
+        0.004450796553606202,
+        0.34891642391172073
+      ],
+      "other_interferes": 0,
+      "n_laws": 160,
+      "sum_check": 7.789793147434591e-14,
+      "integ_err": 2.4644399087268647e-05,
+      "t_vs_stored": 0.0
+    },
+    "N3": {
+      "worlds": 10,
+      "own": [
+        0.7436743768379362,
+        0.4763436351591589,
+        1.4807280430162273
+      ],
+      "within": [
+        0.15642592493555368,
+        0.013131392843107454,
+        0.7305953889726499
+      ],
+      "other": [
+        0.11067396823566589,
+        -0.8045582406561901,
+        0.49818997477201976
+      ],
+      "other_interferes": 54,
+      "n_laws": 160,
+      "sum_check": 5.273028802497308e-12,
+      "integ_err": 0.00031951994061964846,
+      "t_vs_stored": 0.0
+    }
+  }
+}
